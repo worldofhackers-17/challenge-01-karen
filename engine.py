@@ -13,6 +13,11 @@ def process_message(player_id, message):
     objective = player["objective"]
 
     intent = detect(message)
+    print("=" * 50)
+    print("Message   :", message)
+    print("Objective :", objective)
+    print("Intent    :", intent)
+    print("=" * 50)
 
     msg = message.lower().strip()
 

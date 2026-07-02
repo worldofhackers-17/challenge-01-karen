@@ -1,5 +1,4 @@
 from engine import process_message
-from services.llm import ask_ai
 from fastapi import FastAPI, Request
 from fastapi.responses import HTMLResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
